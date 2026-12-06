@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "0.15.0",
+  "versionCode": 20,
+  "versionName": "0.16.0",
   "url": "https://github.com/bryan9412/mi-linea-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.15.0/mi-linea-0.15.0.apk",
-  "sha256": "068b0c45238455ece548ad9c76eff88d5e5412ec66b40431ab3849b5445cd165",
-  "notes": "Contador del tiempo de la sesion Wi-Fi en una notificacion fija con aviso y cierre de sesion, tiempo leido del estado de cuenta."
+  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.16.0/mi-linea-0.16.0.apk",
+  "sha256": "f196b6d229949bc2fbe8726beae9da29241b0b6974a2c19808c617198599b8b7",
+  "notes": "Pantalla Wi-Fi nueva: anillo con el tiempo disponible, consumido, cuenta, boton grande de conectar o cerrar sesion y avisos."
 }
