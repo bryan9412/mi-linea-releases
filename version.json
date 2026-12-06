@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "0.14.0",
+  "versionCode": 18,
+  "versionName": "0.14.1",
   "url": "https://github.com/bryan9412/mi-linea-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.14.0/mi-linea-0.14.0.apk",
-  "sha256": "1c8570329578301d74f1c516cc9ef7eb82a4217b40296f433e2a21fa1bacf584",
-  "notes": "Inicio de sesion en Nauta Hogar con cuenta cifrada, tiempo restante y cierre de sesion. Diagnostico del portal corregido."
+  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.14.1/mi-linea-0.14.1.apk",
+  "sha256": "d6ab741772fd2d50b5d665e7742854f408f5cca3d9c71f4f4bdad4036025efa7",
+  "notes": "Reconoce la sesion abierta de Nauta Hogar, cierre de sesion con el enlace de la propia pagina y resumen de la pagina del portal."
 }
