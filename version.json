@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.14.1",
+  "versionCode": 19,
+  "versionName": "0.15.0",
   "url": "https://github.com/bryan9412/mi-linea-releases/releases/latest",
-  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.14.1/mi-linea-0.14.1.apk",
-  "sha256": "d6ab741772fd2d50b5d665e7742854f408f5cca3d9c71f4f4bdad4036025efa7",
-  "notes": "Reconoce la sesion abierta de Nauta Hogar, cierre de sesion con el enlace de la propia pagina y resumen de la pagina del portal."
+  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.15.0/mi-linea-0.15.0.apk",
+  "sha256": "068b0c45238455ece548ad9c76eff88d5e5412ec66b40431ab3849b5445cd165",
+  "notes": "Contador del tiempo de la sesion Wi-Fi en una notificacion fija con aviso y cierre de sesion, tiempo leido del estado de cuenta."
 }
