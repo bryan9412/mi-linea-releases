@@ -1,0 +1,8 @@
+{
+  "versionCode": 16,
+  "versionName": "0.13.0",
+  "url": "https://github.com/bryan9412/mi-linea-releases/releases/latest",
+  "apk": "https://github.com/bryan9412/mi-linea-releases/releases/download/v0.13.0/mi-linea-0.13.0.apk",
+  "sha256": "11a6e565642c074ebbf060ce95fa04fea0efe4505e0c30090f578b6cf5e968e7",
+  "notes": "Confirmacion automatica en las compras, paquetes y servicios en una sola lista, accesos rapidos editables y diagnostico del portal de Nauta Hogar."
+}
